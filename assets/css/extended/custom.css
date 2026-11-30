@@ -54,7 +54,10 @@
 .post-content h4,
 .category-title,
 .recent-posts li,
-.profile-intro {
+.profile-intro,
+.series-nav li,
+.related-posts li,
+.paginav a span {
     word-break: keep-all;
     overflow-wrap: anywhere;
 }
@@ -115,4 +118,10 @@
 .profile-intro a {
     text-decoration: underline;
     text-underline-offset: 3px;
+}
+
+/* 빵부스러기 '홈' 링크 15px 폭 → 좌우 여백으로 터치 영역 24px 이상 확보(배치는 그대로) */
+.breadcrumbs a {
+    padding: 0 5px;
+    margin: 0 -5px;
 }

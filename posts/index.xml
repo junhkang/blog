@@ -434,7 +434,7 @@
       <description>PostgreSQL 대량 인서트는 autocommit 해제, COPY 사용, 인덱스와 FK 제약 삭제 후 재생성, max_wal_size 증가, 작업 후 ANALYZE로 빨라집니다. 공식 문서 가이드와 pg_dump 복구 시 주의점, 운영 DB 적용 검토를 정리합니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL] 외래키(Foreign Keys) 개념, 사용법, 장단점, 적용검토</title>
+      <title>[PostgreSQL] Foreign Key(외래키) 개념과 사용법 — ON DELETE CASCADE, 장단점</title>
       <link>https://junhkang.com/posts/64/</link>
       <pubDate>Thu, 22 Feb 2024 18:28:23 +0900</pubDate>
       <guid>https://junhkang.com/posts/64/</guid>

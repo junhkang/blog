@@ -17,6 +17,7 @@
 
 PostgreSQL 성능 최적화와 운영, Spring·Java 백엔드, AWS·Linux 인프라, LLM 적용까지 실무에서 부딪히며 정리한 기술 글 모음입니다.
 
+- [[PostgreSQL] STRING_AGG — 여러 행을 쉼표로 합치기 (GROUP_CONCAT, LISTAGG 대체)](https://junhkang.com/posts/postgresql-string-agg/): PostgreSQL에서 여러 행의 문자열을 하나로 합칠 때는 STRING_AGG(컬럼, ', ')를 씁니다. MySQL GROUP_CONCAT, Oracle LISTAGG에 해당하며, ORDER BY 정렬, DISTINCT 중복 제거, 숫자 컬럼 형 변환, NULL 처리, ARRAY_AGG와의 차이를 예제로 정리합니다. (2026-12-01)
 - [[PostgreSQL] UPSERT — INSERT ON CONFLICT DO UPDATE 사용법과 주의점](https://junhkang.com/posts/postgresql-upsert-on-conflict/): PostgreSQL에서 UPSERT는 INSERT ... ON CONFLICT (키) DO UPDATE SET ... = EXCLUDED....로 합니다. 충돌 대상 지정, EXCLUDED, DO NOTHING, 조건부 갱신, MERGE와의 차이, 시퀀스 소모 같은 실무 주의점을 예제로 정리합니다. (2026-11-24)
 - [[LLM] Vertex AI를 쓰기 전에 걸어 둘 비용 가드레일 — 예산 알림과 토큰 할당량](https://junhkang.com/posts/llm-api-cost-guardrails/): LLM API 비용은 출력보다 입력 토큰에서 먼저 불어나는 경우가 많고, GCP 예산은 알림일 뿐 과금을 멈추지 않습니다. Vertex AI를 쓰기 시작할 때 예산 알림, 토큰 할당량, 프로젝트 분리, 인증 점검을 어떤 순서로 걸어 두면 되는지 정리합니다. (2026-11-03)
 - [[PostgreSQL] 배치마다 반복되는 집계는 Materialized View로 빼라](https://junhkang.com/posts/postgresql-materialized-view-batch-aggregate/): 배치로 조금씩 읽어 가는 쿼리에 집계 서브쿼리가 붙어 있으면, LIMIT과 상관없이 배치마다 원천 테이블 전체를 다시 집계합니다. 집계를 Materialized View로 빼고, 결과가 원본과 같은지 EXCEPT ALL로 검증하고, 갱신을 운영하는 방법을 정리합니다. (2026-11-03)

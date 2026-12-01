@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://junhkang.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[PostgreSQL] STRING_AGG — 여러 행을 쉼표로 합치기 (GROUP_CONCAT, LISTAGG 대체)</title>
+      <link>https://junhkang.com/posts/postgresql-string-agg/</link>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://junhkang.com/posts/postgresql-string-agg/</guid>
+      <description>PostgreSQL에서 여러 행의 문자열을 하나로 합칠 때는 STRING_AGG(컬럼, &amp;#39;, &amp;#39;)를 씁니다. MySQL GROUP_CONCAT, Oracle LISTAGG에 해당하며, ORDER BY 정렬, DISTINCT 중복 제거, 숫자 컬럼 형 변환, NULL 처리, ARRAY_AGG와의 차이를 예제로 정리합니다.</description>
+    </item>
     <item>
       <title>[PostgreSQL] UPSERT — INSERT ON CONFLICT DO UPDATE 사용법과 주의점</title>
       <link>https://junhkang.com/posts/postgresql-upsert-on-conflict/</link>

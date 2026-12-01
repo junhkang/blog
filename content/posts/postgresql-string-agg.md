@@ -1,7 +1,6 @@
 ---
 title: "[PostgreSQL] STRING_AGG — 여러 행을 쉼표로 합치기 (GROUP_CONCAT, LISTAGG 대체)"
-date: '2026-11-28 12:00:00'
-draft: true
+date: '2026-12-01 09:00:00'
 categories: ['PostgreSQL']
 tags: ['PostgreSQL', 'SQL', 'STRING_AGG', '집계 함수']
 description: "PostgreSQL에서 여러 행의 문자열을 하나로 합칠 때는 STRING_AGG(컬럼, ', ')를 씁니다. MySQL GROUP_CONCAT, Oracle LISTAGG에 해당하며, ORDER BY 정렬, DISTINCT 중복 제거, 숫자 컬럼 형 변환, NULL 처리, ARRAY_AGG와의 차이를 예제로 정리합니다."

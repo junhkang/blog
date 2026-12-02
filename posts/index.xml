@@ -742,7 +742,7 @@
       <description>PostgreSQL 8.1부터 USER와 GROUP은 ROLE로 통합되었고, 지금은 USER가 기본으로 LOGIN 권한을 가진다는 점만 다릅니다. CREATE ROLE, USER, GROUP 문법과 SUPERUSER, CREATEDB 등 권한 옵션을 정리합니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL] 제약조건 (Constraint) 개념 및 설정 (Primary Keys, Foreign Keys, Unique, Not null, Check)</title>
+      <title>[PostgreSQL] 제약조건(Constraint) 종류와 추가·삭제 — PK, FK, UNIQUE, NOT NULL, CHECK</title>
       <link>https://junhkang.com/posts/21/</link>
       <pubDate>Tue, 10 Oct 2023 15:41:50 +0900</pubDate>
       <guid>https://junhkang.com/posts/21/</guid>

@@ -17,6 +17,7 @@
 
 PostgreSQL 성능 최적화와 운영, Spring·Java 백엔드, AWS·Linux 인프라, LLM 적용까지 실무에서 부딪히며 정리한 기술 글 모음입니다.
 
+- [[PostgreSQL] generate_series — 날짜·숫자 연속 데이터 만들기, 빈 날짜 0으로 채우기](https://junhkang.com/posts/postgresql-generate-series/): PostgreSQL generate_series(시작, 끝, 간격)는 숫자나 날짜를 연속된 행으로 만들어 줍니다. 일별 통계에서 데이터가 없는 날을 0으로 채우는 LEFT JOIN 패턴, 월별·시간별 간격, 테스트 데이터 대량 생성, 타임존 주의점을 예제로 정리합니다. (2026-12-03)
 - [[PostgreSQL] STRING_AGG — 여러 행을 쉼표로 합치기 (GROUP_CONCAT, LISTAGG 대체)](https://junhkang.com/posts/postgresql-string-agg/): PostgreSQL에서 여러 행의 문자열을 하나로 합칠 때는 STRING_AGG(컬럼, ', ')를 씁니다. MySQL GROUP_CONCAT, Oracle LISTAGG에 해당하며, ORDER BY 정렬, DISTINCT 중복 제거, 숫자 컬럼 형 변환, NULL 처리, ARRAY_AGG와의 차이를 예제로 정리합니다. (2026-12-01)
 - [[PostgreSQL] UPSERT — INSERT ON CONFLICT DO UPDATE 사용법과 주의점](https://junhkang.com/posts/postgresql-upsert-on-conflict/): PostgreSQL에서 UPSERT는 INSERT ... ON CONFLICT (키) DO UPDATE SET ... = EXCLUDED....로 합니다. 충돌 대상 지정, EXCLUDED, DO NOTHING, 조건부 갱신, MERGE와의 차이, 시퀀스 소모 같은 실무 주의점을 예제로 정리합니다. (2026-11-24)
 - [[LLM] Vertex AI를 쓰기 전에 걸어 둘 비용 가드레일 — 예산 알림과 토큰 할당량](https://junhkang.com/posts/llm-api-cost-guardrails/): LLM API 비용은 출력보다 입력 토큰에서 먼저 불어나는 경우가 많고, GCP 예산은 알림일 뿐 과금을 멈추지 않습니다. Vertex AI를 쓰기 시작할 때 예산 알림, 토큰 할당량, 프로젝트 분리, 인증 점검을 어떤 순서로 걸어 두면 되는지 정리합니다. (2026-11-03)

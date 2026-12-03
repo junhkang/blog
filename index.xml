@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://junhkang.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[PostgreSQL] generate_series — 날짜·숫자 연속 데이터 만들기, 빈 날짜 0으로 채우기</title>
+      <link>https://junhkang.com/posts/postgresql-generate-series/</link>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://junhkang.com/posts/postgresql-generate-series/</guid>
+      <description>PostgreSQL generate_series(시작, 끝, 간격)는 숫자나 날짜를 연속된 행으로 만들어 줍니다. 일별 통계에서 데이터가 없는 날을 0으로 채우는 LEFT JOIN 패턴, 월별·시간별 간격, 테스트 데이터 대량 생성, 타임존 주의점을 예제로 정리합니다.</description>
+    </item>
     <item>
       <title>[PostgreSQL] STRING_AGG — 여러 행을 쉼표로 합치기 (GROUP_CONCAT, LISTAGG 대체)</title>
       <link>https://junhkang.com/posts/postgresql-string-agg/</link>

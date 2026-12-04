@@ -434,7 +434,7 @@
       <description>PostgreSQL은 트랜잭션을 virtual xid와 32비트 xid로 식별하고, xid를 순환 카운터로 비교하기 때문에 20억 트랜잭션마다 wraparound 방지 vacuum이 필요합니다. pg_locks 확인법과 서브트랜잭션 구조도 정리합니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL] WAL (Write-Ahead Logging) / 아카이브 모드 백업(Archive mode backup)의 개념 및 장단점</title>
+      <title>[PostgreSQL] WAL(Write-Ahead Logging)이란 — 아카이브 모드 백업과 PITR 장단점</title>
       <link>https://junhkang.com/posts/66/</link>
       <pubDate>Mon, 26 Feb 2024 18:04:32 +0900</pubDate>
       <guid>https://junhkang.com/posts/66/</guid>
@@ -707,7 +707,7 @@
       <description>스레드는 프로세스 안에서 CPU가 수행하는 흐름의 단위로, 레지스터와 스택은 각자 갖고 코드와 데이터 영역은 공유합니다. 유저 스레드와 커널 스레드의 차이, 멀티스레드의 장단점과 경쟁 조건, Many-to-One 같은 멀티스레딩 모델을 정리합니다.</description>
     </item>
     <item>
-      <title>[AWS] RDS 적정 인스턴스 선택, 비용 최적화</title>
+      <title>[AWS] RDS 비용 줄이기 — 인스턴스 타입 선택(T·R), Multi-AZ, 예약 인스턴스</title>
       <link>https://junhkang.com/posts/27/</link>
       <pubDate>Mon, 16 Oct 2023 18:35:57 +0900</pubDate>
       <guid>https://junhkang.com/posts/27/</guid>
@@ -861,7 +861,7 @@
       <description>PostgreSQL B-tree 인덱스는 항상 정렬된 균형 트리로, 어떤 값을 찾아도 같은 깊이를 거칩니다. 일치, 부등호, 범위 조건에서 leaf page를 탐색하는 순서와 LIKE &amp;#39;test%&amp;#39;, IS NULL 등 B-tree를 쓸 수 있는 조건을 정리합니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL]  인덱스(INDEX)개념 및 생성, 삭제, 분석, 설계 방법</title>
+      <title>[PostgreSQL] 인덱스(INDEX) 생성·삭제·조회 방법과 설계 — CREATE INDEX, REINDEX</title>
       <link>https://junhkang.com/posts/5/</link>
       <pubDate>Tue, 12 Sep 2023 17:50:18 +0900</pubDate>
       <guid>https://junhkang.com/posts/5/</guid>
@@ -875,7 +875,7 @@
       <description>PostgreSQL에서 pg_locks로 잠금을 조회하고 pg_cancel_backend, pg_terminate_backend로 PID를 종료하는 방법을 다룹니다. 테이블, Row, Page Lock과 Dead Lock, Advisory Lock 개념도 정리합니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL] Trigger, Procedure, Function (history 관리하기)</title>
+      <title>[PostgreSQL] 트리거(Trigger) 사용법 — 변경 이력(history) 테이블 만들기, Function과 Procedure 차이</title>
       <link>https://junhkang.com/posts/3/</link>
       <pubDate>Fri, 08 Sep 2023 13:37:27 +0900</pubDate>
       <guid>https://junhkang.com/posts/3/</guid>

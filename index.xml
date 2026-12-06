@@ -231,7 +231,7 @@
       <description>산군의 2025년을 CTO의 시선에서 돌아봅니다. 데이터와 사용량이 늘고 AI가 서비스에 들어오면서, 기술 완성도에서 팀과 고객 가치로 무게중심을 옮긴 과정을 기록했습니다.</description>
     </item>
     <item>
-      <title>PostgreSQL POSITION 함수로 문자열 내 위치 찾기</title>
+      <title>[PostgreSQL] POSITION 함수 — 문자열 위치 찾기와 포함 여부 확인(LIKE와 비교)</title>
       <link>https://junhkang.com/posts/126/</link>
       <pubDate>Wed, 13 Aug 2025 14:46:00 +0900</pubDate>
       <guid>https://junhkang.com/posts/126/</guid>
@@ -469,7 +469,7 @@
       <description>산업의 역군 공동창업자이자 CTO인 강준혁을 소개합니다. 건설 데이터 플랫폼 개발, 대규모 데이터 처리와 DB 최적화, 개발팀 운영 경험을 담았습니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL] DISK(디스크) 사용량 모니터링</title>
+      <title>[PostgreSQL] 테이블·인덱스·DB 크기(용량) 확인 쿼리 — pg_relation_size, pg_database_size</title>
       <link>https://junhkang.com/posts/74/</link>
       <pubDate>Tue, 19 Mar 2024 16:31:20 +0900</pubDate>
       <guid>https://junhkang.com/posts/74/</guid>
@@ -826,7 +826,7 @@
       <description>PostgreSQL EXPLAIN 실행계획의 cost, rows, width가 어떻게 계산되는지 100만 건 테스트 테이블로 확인합니다. EXPLAIN ANALYZE의 actual time, loops와 BUFFERS, TIMING 등 옵션도 정리합니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL] 뷰(VIEW) 테이블 개념 및 사용, 생성(CREATE), 수정(CREATE OR REPLACE), 삭제(DROP)</title>
+      <title>[PostgreSQL] VIEW(뷰) 생성·수정·삭제 — CREATE VIEW, CREATE OR REPLACE, DROP VIEW</title>
       <link>https://junhkang.com/posts/25/</link>
       <pubDate>Wed, 11 Oct 2023 19:29:02 +0900</pubDate>
       <guid>https://junhkang.com/posts/25/</guid>

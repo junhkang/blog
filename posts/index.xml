@@ -161,7 +161,7 @@
       <description>PostgreSQL의 트랜잭션 ID는 32비트라 약 42억 개인데, 실제 freeze 기준은 그 절반인 20억입니다. 순환 카운터에서 두 트랜잭션의 전후 관계를 부호 있는 정수 비교로 판정하기 때문인데, 그 원리와 age() 모니터링 방법을 정리합니다.</description>
     </item>
     <item>
-      <title>PostgreSQL POSITION 함수로 문자열 내 위치 찾기</title>
+      <title>[PostgreSQL] POSITION 함수 — 문자열 위치 찾기와 포함 여부 확인(LIKE와 비교)</title>
       <link>https://junhkang.com/posts/126/</link>
       <pubDate>Wed, 13 Aug 2025 14:46:00 +0900</pubDate>
       <guid>https://junhkang.com/posts/126/</guid>
@@ -378,7 +378,7 @@
       <description>TOAST는 8KB 페이지에 들어가지 않는 가변 길이 값을 압축하거나 별도 테이블에 chunk로 나눠 저장하는 PostgreSQL의 기법입니다. varlena 헤더, PGLZ·LZ4 압축, PLAIN·EXTENDED·EXTERNAL·MAIN 저장 전략을 정리합니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL] DISK(디스크) 사용량 모니터링</title>
+      <title>[PostgreSQL] 테이블·인덱스·DB 크기(용량) 확인 쿼리 — pg_relation_size, pg_database_size</title>
       <link>https://junhkang.com/posts/74/</link>
       <pubDate>Tue, 19 Mar 2024 16:31:20 +0900</pubDate>
       <guid>https://junhkang.com/posts/74/</guid>
@@ -721,7 +721,7 @@
       <description>PostgreSQL EXPLAIN 실행계획의 cost, rows, width가 어떻게 계산되는지 100만 건 테스트 테이블로 확인합니다. EXPLAIN ANALYZE의 actual time, loops와 BUFFERS, TIMING 등 옵션도 정리합니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL] 뷰(VIEW) 테이블 개념 및 사용, 생성(CREATE), 수정(CREATE OR REPLACE), 삭제(DROP)</title>
+      <title>[PostgreSQL] VIEW(뷰) 생성·수정·삭제 — CREATE VIEW, CREATE OR REPLACE, DROP VIEW</title>
       <link>https://junhkang.com/posts/25/</link>
       <pubDate>Wed, 11 Oct 2023 19:29:02 +0900</pubDate>
       <guid>https://junhkang.com/posts/25/</guid>

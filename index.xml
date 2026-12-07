@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://junhkang.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[PostgreSQL] date_trunc — 일별·주별·월별 집계, 날짜 자르기와 EXTRACT 차이</title>
+      <link>https://junhkang.com/posts/postgresql-date-trunc/</link>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://junhkang.com/posts/postgresql-date-trunc/</guid>
+      <description>PostgreSQL date_trunc(&amp;#39;month&amp;#39;, 컬럼)은 날짜·시간을 지정한 단위의 시작 시각으로 잘라 줍니다. 일별·주별·월별 GROUP BY 집계, 주 시작 요일, 타임존(timestamptz) 주의점, EXTRACT·TO_CHAR와의 차이, 인덱스를 타는 범위 조건 쓰는 법을 예제로 정리합니다.</description>
+    </item>
     <item>
       <title>[PostgreSQL] generate_series — 날짜·숫자 연속 데이터 만들기, 빈 날짜 0으로 채우기</title>
       <link>https://junhkang.com/posts/postgresql-generate-series/</link>

@@ -80,7 +80,7 @@ ORDER BY 1;
 포인트:
 - 집계는 서브쿼리에서 먼저 하고 날짜 축과 붙입니다. `orders`를 바로 LEFT JOIN한 뒤 `count(*)`를 쓰면 빈 날이 0이 아니라 1로 나옵니다(`count(o.id)`처럼 컬럼을 세야 합니다).
 - 원본 테이블의 범위 조건은 `>= 시작 AND < 끝+1일`로 둬야 `ordered_at` 인덱스를 탈 수 있습니다. ([인덱스가 있는데 안 쓰는 진짜 이유](/posts/postgresql-planner-3-why-not-index/))
-- 월별·시간별도 똑같습니다. 축은 `generate_series(..., interval '1 month')`, 원본은 `date_trunc('month', ordered_at)`으로 맞춥니다.
+- 월별·시간별도 똑같습니다. 축은 `generate_series(..., interval '1 month')`, 원본은 `date_trunc('month', ordered_at)`으로 맞춥니다. ([date_trunc 날짜 집계](/posts/postgresql-date-trunc/))
 
 ## 4. 테스트 데이터 대량 생성
 

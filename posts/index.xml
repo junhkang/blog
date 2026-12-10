@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://junhkang.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[PostgreSQL] COALESCE·NULLIF로 NULL 처리 — NVL·IFNULL 대체, 0으로 나누기 방지</title>
+      <link>https://junhkang.com/posts/postgresql-coalesce-null/</link>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://junhkang.com/posts/postgresql-coalesce-null/</guid>
+      <description>PostgreSQL에서 NULL을 다른 값으로 바꿀 때는 COALESCE(컬럼, 기본값)를 씁니다. Oracle NVL, MySQL IFNULL에 해당하며, NULLIF로 0으로 나누기 에러 막기, IS NULL·IS DISTINCT FROM 비교, 집계·정렬·문자열 연결에서 NULL이 동작하는 방식을 예제로 정리합니다.</description>
+    </item>
     <item>
       <title>[PostgreSQL] date_trunc — 일별·주별·월별 집계, 날짜 자르기와 EXTRACT 차이</title>
       <link>https://junhkang.com/posts/postgresql-date-trunc/</link>

@@ -17,6 +17,7 @@
 
 PostgreSQL 성능 최적화와 운영, Spring·Java 백엔드, AWS·Linux 인프라, LLM 적용까지 실무에서 부딪히며 정리한 기술 글 모음입니다.
 
+- [[PostgreSQL] COALESCE·NULLIF로 NULL 처리 — NVL·IFNULL 대체, 0으로 나누기 방지](https://junhkang.com/posts/postgresql-coalesce-null/): PostgreSQL에서 NULL을 다른 값으로 바꿀 때는 COALESCE(컬럼, 기본값)를 씁니다. Oracle NVL, MySQL IFNULL에 해당하며, NULLIF로 0으로 나누기 에러 막기, IS NULL·IS DISTINCT FROM 비교, 집계·정렬·문자열 연결에서 NULL이 동작하는 방식을 예제로 정리합니다. (2026-12-10)
 - [[PostgreSQL] date_trunc — 일별·주별·월별 집계, 날짜 자르기와 EXTRACT 차이](https://junhkang.com/posts/postgresql-date-trunc/): PostgreSQL date_trunc('month', 컬럼)은 날짜·시간을 지정한 단위의 시작 시각으로 잘라 줍니다. 일별·주별·월별 GROUP BY 집계, 주 시작 요일, 타임존(timestamptz) 주의점, EXTRACT·TO_CHAR와의 차이, 인덱스를 타는 범위 조건 쓰는 법을 예제로 정리합니다. (2026-12-07)
 - [[PostgreSQL] generate_series — 날짜·숫자 연속 데이터 만들기, 빈 날짜 0으로 채우기](https://junhkang.com/posts/postgresql-generate-series/): PostgreSQL generate_series(시작, 끝, 간격)는 숫자나 날짜를 연속된 행으로 만들어 줍니다. 일별 통계에서 데이터가 없는 날을 0으로 채우는 LEFT JOIN 패턴, 월별·시간별 간격, 테스트 데이터 대량 생성, 타임존 주의점을 예제로 정리합니다. (2026-12-03)
 - [[PostgreSQL] STRING_AGG — 여러 행을 쉼표로 합치기 (GROUP_CONCAT, LISTAGG 대체)](https://junhkang.com/posts/postgresql-string-agg/): PostgreSQL에서 여러 행의 문자열을 하나로 합칠 때는 STRING_AGG(컬럼, ', ')를 씁니다. MySQL GROUP_CONCAT, Oracle LISTAGG에 해당하며, ORDER BY 정렬, DISTINCT 중복 제거, 숫자 컬럼 형 변환, NULL 처리, ARRAY_AGG와의 차이를 예제로 정리합니다. (2026-12-01)

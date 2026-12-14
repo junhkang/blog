@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://junhkang.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[PostgreSQL] 중복 데이터 찾기·삭제 — GROUP BY HAVING, ROW_NUMBER, ctid로 하나만 남기기</title>
+      <link>https://junhkang.com/posts/postgresql-duplicate-rows/</link>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://junhkang.com/posts/postgresql-duplicate-rows/</guid>
+      <description>PostgreSQL에서 중복 행은 GROUP BY ... HAVING count(*) &amp;gt; 1로 찾고, ROW_NUMBER() OVER (PARTITION BY ...)로 순번을 매긴 뒤 2번 이후를 DELETE해 하나만 남깁니다. 기본 키가 없을 때 ctid 사용, DISTINCT ON 조회, 대용량 삭제 시 주의점과 재발 방지 유니크 인덱스까지 정리합니다.</description>
+    </item>
     <item>
       <title>[PostgreSQL] COALESCE·NULLIF로 NULL 처리 — NVL·IFNULL 대체, 0으로 나누기 방지</title>
       <link>https://junhkang.com/posts/postgresql-coalesce-null/</link>

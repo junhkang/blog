@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://junhkang.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[PostgreSQL] pg_stat_statements로 느린 쿼리 찾기 — 설치, 총 실행 시간 TOP 쿼리, 초기화</title>
+      <link>https://junhkang.com/posts/postgresql-pg-stat-statements/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://junhkang.com/posts/postgresql-pg-stat-statements/</guid>
+      <description>pg_stat_statements는 PostgreSQL에서 실행된 쿼리를 형태별로 묶어 호출 수·총 실행 시간·평균 시간을 모아 주는 확장입니다. shared_preload_libraries 설정과 CREATE EXTENSION 설치, 총 시간·평균 시간·호출 수 기준 TOP 쿼리 조회, 버전별 컬럼 이름(total_exec_time), 초기화와 RDS 설정을 정리합니다.</description>
+    </item>
     <item>
       <title>[PostgreSQL] 중복 데이터 찾기·삭제 — GROUP BY HAVING, ROW_NUMBER, ctid로 하나만 남기기</title>
       <link>https://junhkang.com/posts/postgresql-duplicate-rows/</link>

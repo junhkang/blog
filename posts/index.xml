@@ -854,7 +854,7 @@
       <description>PostgreSQL BRIN 인덱스는 물리적으로 인접한 블록 범위마다 최솟값, 최댓값 같은 요약 정보만 저장해 시계열 대용량 테이블에 적합합니다. 요약 관리 함수, B-tree와의 크기, 성능 차이, 지원 연산자를 정리합니다.</description>
     </item>
     <item>
-      <title>[PostgreSQL] GIN인덱스의 원리 및 특징</title>
+      <title>[PostgreSQL] GIN 인덱스란 — 원리, 생성 예제(jsonb·배열·전문 검색), 특징</title>
       <link>https://junhkang.com/posts/10/</link>
       <pubDate>Wed, 13 Sep 2023 19:45:36 +0900</pubDate>
       <guid>https://junhkang.com/posts/10/</guid>

@@ -707,7 +707,7 @@
       <description>스프링 배치 ItemReader는 커넥션 하나로 읽는 Cursor 방식과 offset, limit으로 나눠 읽는 Paging 방식이 있습니다. MybatisCursorItemReader, MybatisPagingItemReader 구현과 페이징 누락 해결법을 다룹니다.</description>
     </item>
     <item>
-      <title>[네트워크] TCP/IP의 개념</title>
+      <title>[네트워크] TCP/IP란 — IP와 TCP의 역할, 흐름제어·혼잡제어</title>
       <link>https://junhkang.com/posts/31/</link>
       <pubDate>Wed, 18 Oct 2023 17:46:05 +0900</pubDate>
       <guid>https://junhkang.com/posts/31/</guid>

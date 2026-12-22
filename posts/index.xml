@@ -308,11 +308,11 @@
       <description>equals는 논리적 동치성 비교가 필요할 때만 재정의하고, 그때는 반사성, 대칭성, 추이성, 일관성, null-아님 규약을 지켜야 합니다. 재정의하지 말아야 할 경우와 ==, instanceof, 형변환, 핵심 필드 비교로 이어지는 구현 순서를 정리합니다.</description>
     </item>
     <item>
-      <title>[GitHub] 민감 정보 커밋 완전 삭제와 머지된 PR 삭제 방법 — BFG, force push</title>
+      <title>[GitHub] PR 삭제 방법 — 머지된 Pull Request와 민감 정보 커밋 완전 삭제 (BFG, force push)</title>
       <link>https://junhkang.com/posts/89/</link>
       <pubDate>Wed, 19 Jun 2024 10:48:11 +0900</pubDate>
       <guid>https://junhkang.com/posts/89/</guid>
-      <description>GitHub에 올린 민감 정보는 커밋 히스토리를 지워도 머지된 Pull Request 화면에 남습니다. BFG Repo-Cleaner와 force push로 히스토리에서 파일을 제거하고, GitHub Support에 PR 삭제를 요청하는 절차를 정리합니다.</description>
+      <description>GitHub PR은 작성자나 관리자가 직접 삭제할 수 없고 Close만 됩니다. 완전 삭제는 GitHub Support 요청으로만 가능합니다. GitHub에 올린 민감 정보는 커밋 히스토리를 지워도 머지된 Pull Request 화면에 남습니다. BFG Repo-Cleaner와 force push로 히스토리에서 파일을 제거하고, GitHub Support에 PR 삭제를 요청하는 절차를 정리합니다.</description>
     </item>
     <item>
       <title>[PostgreSQL] 문자열을 날짜로 변환 — TO_DATE, ::date, ::timestamp 해석 규칙</title>

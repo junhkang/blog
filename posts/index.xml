@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:00:00 +0900</lastBuildDate>
     <atom:link href="https://junhkang.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[PostgreSQL] CASE WHEN 사용법 — 조건 분기, 조건별 집계(FILTER), 정렬·UPDATE 예제</title>
+      <link>https://junhkang.com/posts/postgresql-case-when/</link>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0900</pubDate>
+      <guid>https://junhkang.com/posts/postgresql-case-when/</guid>
+      <description>PostgreSQL에서 조건에 따라 값을 바꿀 때는 CASE WHEN 조건 THEN 값 ... ELSE 값 END를 씁니다. 단순형과 검색형의 차이, 조건별 집계(SUM(CASE WHEN)과 FILTER), ORDER BY 사용자 정렬, UPDATE 한 번에 여러 값 바꾸기, NULL·형 변환 주의점을 예제로 정리합니다.</description>
+    </item>
     <item>
       <title>[PostgreSQL] JSONB 조회 방법 — -&gt;, -&gt;&gt; 연산자, @&gt; 포함 검색, 값 수정(jsonb_set)과 인덱스</title>
       <link>https://junhkang.com/posts/postgresql-jsonb-query/</link>
